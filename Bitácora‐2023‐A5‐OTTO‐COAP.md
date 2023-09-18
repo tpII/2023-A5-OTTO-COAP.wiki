@@ -8,7 +8,7 @@ de informes pasados)
 visualizarlo dentro de la interfaz.
 
 # Semana del 7/9
-* Se realizo la entrega del Plan de Proyecto, junto con su documentacion correspondiente 
+* Se realizo la entrega del Plan de Proyecto, junto con su documentacion correspondiente (SUBIR PDF)
 # Semana del 18/9
 * Obtuvimos los materiales necesarios para la realizacion del proyecto, es decir, la entrega de los componentes de Otto
 
