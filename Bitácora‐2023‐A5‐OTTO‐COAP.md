@@ -1,4 +1,3 @@
-Bitácora-2023-A5-OTTO-COAP
 # Semana del 28/8
 * Elección del proyecto A5-OTTO-CoAP a cargo del docente Alan Castelli
 # Semana del 7/9
