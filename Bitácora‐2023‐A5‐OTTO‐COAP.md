@@ -1,5 +1,12 @@
 # Semana del 28/8
-* Elección del proyecto A5-OTTO-CoAP a cargo del docente Alan Castelli
+* Elección del proyecto A5-OTTO-CoAP a cargo del docente Alan Castelli.
+1) Construcción del robot OTTO, 1 nodeMCU, ultrasonido y 4 servos.
+2) Armar una interfaz (web y celular) que pueda controlarlo como un control remoto.
+3) Analizar el protocolo COAP y cuales son las diferencias con MQTT. (se entregara análisis
+de informes pasados)
+4) Realizar los test con la interfaz de PlatformIO y que genere un reporte tal que podamos
+visualizarlo dentro de la interfaz.
+
 # Semana del 7/9
 * Se realizo la entrega del Plan de Proyecto, junto con su documentacion correspondiente 
 # Semana del 18/9
