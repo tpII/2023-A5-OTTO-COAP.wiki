@@ -8,7 +8,7 @@ de informes pasados)
 visualizarlo dentro de la interfaz.
 
 # Semana del 7/9
-* Se realizo la entrega del Plan de Proyecto, junto con su documentacion correspondiente (SUBIR PDF)
+* Se realizo la entrega del Plan de Proyecto, junto con su documentacion correspondiente.
 # Semana del 18/9
 * Obtuvimos los materiales necesarios para la realizacion del proyecto, es decir, la entrega de los componentes de Otto
 
@@ -17,4 +17,4 @@ visualizarlo dentro de la interfaz.
 
 ![image](https://github.com/tpII/2023-A5-OTTO-COAP/assets/103940284/21488619-69ce-4019-ba0b-5ecf284d1461)
 # Semana del 25/9
-* Desarmado del OTTO para realizar prubas del funcionamiento de los materiales a traves de la herramienta de testeo PlattformIO
+* Desarmado del OTTO para realizar prubas del funcionamiento de los materiales a traves de test de movimiento utilizando PlattformIO
