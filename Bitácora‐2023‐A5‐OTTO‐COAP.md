@@ -18,3 +18,5 @@ visualizarlo dentro de la interfaz.
 ![image](https://github.com/tpII/2023-A5-OTTO-COAP/assets/103940284/21488619-69ce-4019-ba0b-5ecf284d1461)
 # Semana del 25/9
 * Desarmado del OTTO para realizar prubas del funcionamiento de los materiales a traves de test de movimiento utilizando PlattformIO
+# Semana del 2/10
+* Se realizó la entrega del primer informe de avance. 
