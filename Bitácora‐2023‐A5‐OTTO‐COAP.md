@@ -18,6 +18,7 @@ visualizarlo dentro de la interfaz.
 ![image](https://github.com/tpII/2023-A5-OTTO-COAP/assets/103940284/21488619-69ce-4019-ba0b-5ecf284d1461)
 # Semana del 25/9
 * Desarmado del OTTO para realizar prubas del funcionamiento de los materiales a traves de test de movimiento utilizando PlattformIO
-* Quemado del sensor de ultrasonido HC-SR04
+* Detección de posibles fallas en sensor de ultrasonido HC-SR04, se pacto una reunion con la catedra para verificar la integridad de dicho dispositivo
 # Semana del 2/10
+* Investigacion respecto a la implementacion de MQTT y CoAP en el NodeMCU
 * Se realizó la entrega del primer informe de avance. 
