@@ -22,3 +22,5 @@ visualizarlo dentro de la interfaz.
 # Semana del 2/10
 * Investigacion respecto a la implementacion de MQTT y CoAP en el NodeMCU
 * Se realizó la entrega del primer informe de avance. 
+# Semana del 9/10
+* Comienzo de desarrollo de la interfaz web en AngularJS
