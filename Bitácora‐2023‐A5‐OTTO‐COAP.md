@@ -25,3 +25,6 @@ visualizarlo dentro de la interfaz.
 * En conjunto con la catedra se determino que el sensor de ultrasonido HC-SR04 se quemo y se resolvio cambiarlo por otro
 # Semana del 9/10
 * Comienzo de desarrollo de la interfaz web en AngularJS
+# Semana del 16/10
+* Recepcion del sensor HC-SR04 y prueba del mismo
+* Se comenzo la implentacion para la comunicacion mqtt 
