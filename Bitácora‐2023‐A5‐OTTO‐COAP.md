@@ -20,11 +20,19 @@ visualizarlo dentro de la interfaz.
 * Desarmado del OTTO para realizar prubas del funcionamiento de los materiales a traves de test de movimiento utilizando PlattformIO
 * Detección de posibles fallas en sensor de ultrasonido HC-SR04, se pacto una reunion con la catedra para verificar la integridad de dicho dispositivo.
 # Semana del 2/10
-* Investigacion respecto a la implementacion de MQTT y CoAP en el NodeMCU
+* Investigación respecto a la implementación de MQTT y CoAP en el NodeMCU
 * Se realizó la entrega del primer informe de avance. 
 * En conjunto con la catedra se determino que el sensor de ultrasonido HC-SR04 se quemo y se resolvio cambiarlo por otro
 # Semana del 9/10
 * Comienzo de desarrollo de la interfaz web en AngularJS
 # Semana del 16/10
 * Recepcion del sensor HC-SR04 y prueba del mismo
-* Se comenzo la implentacion para la comunicacion mqtt 
+* Se comenzo la implentación para la comunicación mqtt 
+# Semana 30/10
+* Finalazación de la logica para la comunicacion CoAP en NodeMCU
+* Finalización de la logica para MQTT en NodeMCU
+* Se finaliza el desarrollo final de la aplicacion web escrita en angular
+# Semana 6/11
+* Se realiza la configuracion del broker de MQTT y el servidor CoAP
+* Se prueba el funcionamiento de ambos protocolos presentado dificultades a la hora de ejecutarlos. Se analizis de los errores presentados y se llega a la conclución de que ambos servicios no se encuentran configurados correctamente, se procede a la busqueda de una solucion para dichos incovenientes. 
+* Entraga del segundo informe de avance del proyecto
