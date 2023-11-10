@@ -34,5 +34,5 @@ visualizarlo dentro de la interfaz.
 * Se finaliza el desarrollo final de la aplicacion web escrita en angular
 # Semana 6/11
 * Se realiza la configuracion del broker de MQTT y el servidor CoAP
-* Se prueba el funcionamiento de ambos protocolos presentado dificultades a la hora de ejecutarlos. Se analizis de los errores presentados y se llega a la conclución de que ambos servicios no se encuentran configurados correctamente, se procede a la busqueda de una solucion para dichos incovenientes. 
+* Se prueba el funcionamiento de ambos protocolos presentado dificultades a la hora de ejecutarlos. Se analiza los errores presentados y se llega a la conclución de que ambos servicios no se encuentran configurados correctamente, se procede a la busqueda de una solucion para dichos incovenientes. 
 * Entraga del segundo informe de avance del proyecto
