@@ -33,6 +33,12 @@ visualizarlo dentro de la interfaz.
 * Finalización de la logica para MQTT en NodeMCU
 * Se finaliza el desarrollo final de la aplicacion web escrita en angular
 # Semana 6/11
-* Se realiza la configuracion del broker de MQTT y el servidor CoAP
-* Se prueba el funcionamiento de ambos protocolos presentado dificultades a la hora de ejecutarlos. Se analiza los errores presentados y se llega a la conclución de que ambos servicios no se encuentran configurados correctamente, se procede a la busqueda de una solucion para dichos incovenientes. 
+* Se realiza la configuracion del broker de MQTT y el servidor CoAP. La configuracion de MQTT se realiza a traves del server Mosquitto y para el caso de CoAP se lo configura en Node.Js
+* Se prueba el funcionamiento de ambos protocolos presentado dificultades a la hora de ejecutarlos. Se analiza los errores presentados, para el caso de MQTT, el error por consola es el siguiente mqtt.js:4736 WebSocket connection to 'ws://192.168.0.160:1883/mqtt' failed: Error during WebSocket handshake: net::ERR_CONNECTION_RESET
+![image](https://github.com/tpII/2023-A5-OTTO-COAP/assets/103940284/4178eb70-5538-4135-a6f7-f4f92e73b152)
+
+ Para el caso de CoAP presenta el siguiente error: coap.service.ts:25     POST http://192.168.0.160:5683/message net::ERR_CONNECTION_REFUSED
+![image](https://github.com/tpII/2023-A5-OTTO-COAP/assets/103940284/ca572b06-4a81-4230-809d-7df1913eef98)
+ 
+Se llega a la conclución de que ambos servicios no se encuentran configurados correctamente, se procede a la busqueda de una solucion para dichos incovenientes. 
 * Entraga del segundo informe de avance del proyecto
