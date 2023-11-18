@@ -44,3 +44,5 @@ Para el caso de CoAP presenta el siguiente error: coap.service.ts:25  POST http:
  
 Se llega a la conclución de que ambos servicios no se encuentran configurados correctamente, se procede a la busqueda de una solucion para dichos incovenientes. 
 * Entraga del segundo informe de avance del proyecto
+#Semana 13/11
+Se relizo la prueba de la comunicacion entre el broker MQTT en Mosquitto con el Robot Otto y recibe los movimientos que se publican en el broker
