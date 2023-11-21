@@ -46,3 +46,6 @@ Se llega a la conclución de que ambos servicios no se encuentran configurados c
 * Entraga del segundo informe de avance del proyecto
 # Semana 13/11
 Se relizo la prueba de la comunicacion entre el broker MQTT en Mosquitto con el Robot Otto y recibe lo que se publican en el broker y ejecuta el movimiento
+Se realizo prueba de la comunicacion entre el servidor CoAP con el robot Otto y el servidor no recibe la petición Get que genera el Otto. Se pudo determinar que la libreria CoAP Simple que se estaba utilizando para configurar el cliente CoAP en el NodeMCU no estaba realizando correctamente la conección al servidor.
+# Semana 20/11
+Se Soluciono el problema de comunicacion del robot Otto con el servidor CoAP, esto se logro al usar la libreria Thing.CoAP y se a realizado una prubra de comunicacion que resulto exitosa.
