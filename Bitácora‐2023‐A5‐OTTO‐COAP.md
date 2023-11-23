@@ -29,7 +29,7 @@ visualizarlo dentro de la interfaz.
 * Recepcion del sensor HC-SR04 y prueba del mismo
 * Se comenzo la implentación para la comunicación mqtt 
 # Semana 30/10
-* Finalazación de la logica para la comunicacion CoAP en NodeMCU
+* Finalazación de la logica para la comunicacion CoAP en NodeMCU utilizando la libreria CoAP-Simple del autor hirotakaster
 * Finalización de la logica para MQTT en NodeMCU
 * Se finaliza el desarrollo final de la aplicacion web escrita en angular
 # Semana 6/11
@@ -44,10 +44,11 @@ Para el caso de CoAP presenta el siguiente error: coap.service.ts:25  POST http:
  
 Se llega a la conclución de que ambos servicios no se encuentran configurados correctamente, se procede a la busqueda de una solucion para dichos incovenientes. 
 * Entraga del segundo informe de avance del proyecto
+* Se replanteo el servidor CoAP a que se levante mediante Python.
 # Semana 13/11
 * Se relizo la prueba de la comunicacion entre el broker MQTT en Mosquitto con el Robot Otto y recibe lo que se publican en el broker y ejecuta el movimiento. Queda solucionar la comunicacion entre la app web y el broker, ya que no logra conectarse y enviar los movimientos
 * Se realizo prueba de la comunicacion entre el servidor CoAP con el robot Otto y el servidor no recibe la petición Get que genera el Otto. Se pudo determinar que la libreria CoAP Simple que se estaba utilizando para configurar el cliente CoAP en el NodeMCU no estaba realizando correctamente la conección al servidor.
 # Semana 20/11
-* Se Soluciono el problema de comunicacion del robot Otto con el servidor CoAP, esto se logro al usar la libreria Thing.CoAP y se a realizado una prubra de comunicacion que resulto exitosa.
+* Se Soluciono el problema de comunicacion del robot Otto con el servidor CoAP, esto se logro al usar la libreria Thing.CoAP y se a realizado una pruebas de comunicacion que resulto exitosa.
 * Se soluciona el problema de comunicacion entre la app web y el broker MQTT mosquitto: Se procedio a la creacion de un servidor en JavaScript usando las librerias WebServices y http para que actue de intermediario entre la app web y el broker MQTT, ya que cuando se ejecuta la aplicación en un navegador, existen restricciones de seguridad del propio navegador, que pueden limitan las conexiones directas a servidores externos
-* Como se implemento que el NodeMCU este realizando polling del recurso movimiento, lo que realizara continuamente peticiones GET al servidor y reciviendo recurso. Para que no continue haciendo GET continuos se utilizo otra de las herramientas que brinda CoAP que es la utilizacion de la observacion del recurso que permite que el cliente reciba el valor del recurso cada ves que se actualize en el servidor. 
+* Como se implemento que el NodeMCU este realizando polling del recurso movimiento, lo que realizara continuamente peticiones GET al servidor y reciviendo recurso. Para que no continue haciendo GET continuos se utilizo otra de las herramientas que brinda CoAP que es la utilizacion de la observacion del recurso que permite que el cliente reciba el valor del recurso cada ves que se actualize en el servidor. Se tuvo un problema con el observe que se soluciono actualizando la libreria CoAP a su version más actual 
