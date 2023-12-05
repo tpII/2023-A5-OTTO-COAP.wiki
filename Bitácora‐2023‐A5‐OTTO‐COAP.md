@@ -55,5 +55,9 @@ Se llega a la conclución de que ambos servicios no se encuentran configurados c
 # Semana del 26/11
 * Como se implemento que el NodeMCU este realizando polling del recurso movimiento, lo que realizara continuamente peticiones GET al servidor y recibiendo recurso. Para que no continúe haciendo GET continuos se utilizo otra de las herramientas que brinda CoAP que es la utilización de la observación del recurso que permite que el cliente reciba el valor del recurso cada ves que se actualice en el servidor. Se tuvo un problema con el observe que se soluciono actualizando la librería CoAP a su versión más actual.
 * Se realizo la prueba del proxy desarrollado en websocket para administrar la comunicación, tanto de MQTT como la de CoAP, entre el interfaz web y el nodeMCU, el resultado fue que se pudo establecer la comunicación correctamente entre interfaz y el nodeMCU.
-* Se implemento correctamente la utilizacion de Docker. Se crean los archivos de Dockerfile, tanto en WebSocket y en el CoAP-server. Utilizando la herramienta de docker-compose, nos permite evitar tener que ejecutar por separado cada uno de los server y unificando en un solo comando. Para el caso de mosquitto mqtt, se descarga una imagen que se encuentra disponible en el repositorio de docker, en este caso, eclipse-mosquitto
+* Se implemento correctamente la utilizacion de Docker. Se crean los archivos de Dockerfile, tanto en WebSocket y en el CoAP-server. Utilizando la herramienta de docker-compose, nos permite evitar tener que ejecutar por separado cada uno de los server y unificando en un solo comando. Para el caso de mosquitto mqtt, se descarga una imagen que se encuentra disponible en el repositorio de docker, en este caso, eclipse-mosquitto.
+* Se realizaron los test unitarios en angular, con su correcto funcionamiento
+* Se implemento el calculo del RTT entre la interfaz web y el NodeMCU, cuyo resultado se destaca en el informe.
+# Semana 4/12
+* Se realiza la entrega del informe final
  
