@@ -58,6 +58,7 @@ Se llega a la conclución de que ambos servicios no se encuentran configurados c
 * Se implemento correctamente la utilizacion de Docker. Se crean los archivos de Dockerfile, tanto en WebSocket y en el CoAP-server. Utilizando la herramienta de docker-compose, nos permite evitar tener que ejecutar por separado cada uno de los server y unificando en un solo comando. Para el caso de mosquitto mqtt, se descarga una imagen que se encuentra disponible en el repositorio de docker, en este caso, eclipse-mosquitto.
 * Se realizaron los test unitarios en angular, con su correcto funcionamiento
 * Se implemento el calculo del RTT entre la interfaz web y el NodeMCU, cuyo resultado se destaca en el informe.
+* Se realizo el test unitario en PlatformIO, presentando fallas detalladas en el informe final
 # Semana 4/12
 * Se realiza la entrega del informe final
  
