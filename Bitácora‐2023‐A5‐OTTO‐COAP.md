@@ -61,4 +61,5 @@ Se llega a la conclución de que ambos servicios no se encuentran configurados c
 * Se realizo el test unitario en PlatformIO, presentando fallas detalladas en el informe final
 # Semana 4/12
 * Se realiza la entrega del informe final
+* Muestra final del proyecto.
  
